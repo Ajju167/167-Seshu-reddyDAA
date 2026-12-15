@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T18:25:13.608Z",
+  "updatedAt": "2026-12-15T18:25:44.900Z",
   "problems": [
+    {
+      "frontendId": "8",
+      "title": "String to Integer (atoi)",
+      "slug": "string-to-integer-atoi",
+      "problemName": "0008-string-to-integer-atoi",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
+      "folderPath": "0008-string-to-integer-atoi/",
+      "readmePath": "0008-string-to-integer-atoi/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0008-string-to-integer-atoi.cpp",
+          "path": "0008-string-to-integer-atoi/0008-string-to-integer-atoi.cpp",
+          "sha": "f9c24179a81045d8301b1c83a3bf06efddf1729c",
+          "lastSyncedAt": "2026-12-15T18:25:44.900Z"
+        }
+      ]
+    },
     {
       "frontendId": "12",
       "title": "Integer to Roman",
